@@ -1,0 +1,10 @@
+{
+ "appId": "id.noviasari.hub",
+ "appName": "Novia Sari Hub",
+ "webDir": "www",
+ "plugins": {
+  "LocalNotifications": {
+   "iconColor": "#C66B91"
+  }
+ }
+}
