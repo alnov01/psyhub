@@ -16,4 +16,4 @@ Settings -> Pages -> Source: GitHub Actions, lalu Actions -> *Deploy website* ->
 Buat repositori **privat** kosong untuk data, buat token fine-grained (hanya repositori itu, izin Contents: Read and write), lalu isi di Pengaturan tiap perangkat dengan kata sandi enkripsi yang sama.
 
 ## Keterbatasan
-Dokumen tidak ikut sinkron (pakai cadangan). Widget layar utama belum ada. APK debug ditandatangani kunci debug; untuk rilis dibutuhkan keystore sendiri (jangan di-commit).
+Dokumen tidak ikut sinkron (pakai cadangan). Jika dua perangkat mengedit data yang sama sebelum sempat sinkron, versi yang lebih lama disimpan sebagai salinan "(salinan konflik ...)". Widget layar utama belum ada. APK debug ditandatangani kunci debug; untuk rilis dibutuhkan keystore sendiri (jangan di-commit).
