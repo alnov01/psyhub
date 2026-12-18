@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_desc">Agenda 7 hari ke depan</string>
+    <string name="widget_cal_desc">Kalender bulanan, agenda hari terpilih, dan pengingat</string>
+</resources>
